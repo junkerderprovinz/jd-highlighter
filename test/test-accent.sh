@@ -15,4 +15,11 @@ render_properties "$(dirname "$0")/../theme/cfg/laf/FlatDarkLaf.json" '#4589ff' 
 grep -q '"colorfortablemouseoverrowbackground": "#ff4589ff"' "$TMPJ" || { echo "FAIL: accent not in the colour JSON"; exit 1; }
 grep -q '"colorfortablemouseoverrowforeground": "#fff4f4f4"' "$TMPJ" || { echo "FAIL: accent-fg not in the colour JSON"; exit 1; }
 ! grep -q '@@' "$TMPJ" || { echo "FAIL: leftover token in the colour JSON"; exit 1; }
+# The inline rename editor sits on the selected row, so selected text needs its own colour.
+for laf in FlatDarkLaf FlatLightLaf; do
+  render_properties "$(dirname "$0")/../theme/flatlaf/$laf.properties.tmpl" '#ffee00' "$TMP"
+  row=$(sed -n 's/.*"colorfortableselectedrowsbackground": "#ff\([0-9a-fA-F]*\)".*/#\1/p' "$(dirname "$0")/../theme/cfg/laf/$laf.json")
+  sel=$(sed -n 's/^TextField.selectionBackground *= *//p' "$TMP")
+  [ -n "$sel" ] && [ "$sel" != "$row" ] || { echo "FAIL: $laf text selection matches the selected row"; exit 1; }
+done
 echo "ALL PASS"
