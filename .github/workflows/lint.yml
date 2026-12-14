@@ -28,7 +28,7 @@ jobs:
 
       - name: ShellCheck
         run: |
-          sudo apt-get update && sudo apt-get install -y shellcheck
+          shellcheck --version | head -n 2
           # -s sh: lib/accent.sh is a sourced library with no shebang.
           # SC1090/SC1091: installers source lib/accent.sh via a computed path (fine, intentional).
           shellcheck -s sh -e SC1090,SC1091 \
