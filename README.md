@@ -120,59 +120,52 @@ accent-free "JD Plain in dark" instead? Use that one; JD Highlighter is the bord
 
 <p><a id="4-screenshots" href="#4-screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/4-screenshots-dark.svg"><img src=".github/assets/sections/4-screenshots.svg" alt="4. Screenshots" width="100%"></picture></a></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/preview.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/preview-light.png" alt="The download list in JD Highlighter Dark with five running downloads, yellow progress bars and the speed graph at the top" width="100%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/preview.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/preview-light.png" alt="The download list in JD Highlighter Dark with five running downloads, yellow progress bars and the speed graph at the top" width="100%"></picture><br>
+  Packages, speed and progress sit on one calm dark card.
+</p>
 
-### JDownloader, finally in the dark
+<br><br>
 
-Packages, speed and progress sit on one calm dark card. Yellow is the accent it starts with.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/linkgrabber.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/linkgrabber-light.png" alt="The LinkGrabber in JD Highlighter Dark with fourteen links in five packages and the filter column on the right" width="100%"></picture><br>
+  In the LinkGrabber, the list, the filters, the overview and the bottom bar each get their own card.
+</p>
 
-<br>
+<br><br>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/linkgrabber.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/linkgrabber-light.png" alt="The LinkGrabber in JD Highlighter Dark with fourteen links in five packages and the filter column on the right" width="100%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/settings.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/settings-light.png" alt="The User Interface settings in JD Highlighter Dark with the rows for accent colour, account bar and appearance" width="100%"></picture><br>
+  You pick the accent colour and the appearance in JDownloader's own settings, under User Interface.
+</p>
 
-### The LinkGrabber plays along
+<br><br>
 
-The list, the filters, the overview and the bottom bar each get their own card.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/menu.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/menu-light.png" alt="The Settings menu open over the download list, with line icons, number fields and check boxes" width="100%"></picture><br>
+  The menus have clean line icons, readable switches and your accent on whatever you point at.
+</p>
 
-<br>
+<br><br>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/settings.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/settings-light.png" alt="The User Interface settings in JD Highlighter Dark with the rows for accent colour, account bar and appearance" width="100%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/preview-accent.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/preview-accent-light.png" alt="The same download list with a blue accent on the buttons, the progress bars and the speed graph" width="100%"></picture><br>
+  With a blue accent, the buttons, the progress bars and the speed graph follow along.
+</p>
 
-### Your colour, your look
+<br><br>
 
-You pick the accent colour and the appearance in JDownloader's own settings, under User Interface.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/light-downloads.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/light-downloads-light.png" alt="The same download list in JD Highlighter Light with white cards and yellow progress bars" width="100%"></picture><br>
+  JD Highlighter Light has the same cards on a light grey ground.
+</p>
 
-<br>
+<br><br>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/menu.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/menu-light.png" alt="The Settings menu open over the download list, with line icons, number fields and check boxes" width="100%"></picture></p>
-
-### Even the menus got the memo
-
-Clean line icons, readable switches and your accent on whatever you point at.
-
-<br>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/preview-accent.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/preview-accent-light.png" alt="The same download list with a blue accent on the buttons, the progress bars and the speed graph" width="100%"></picture></p>
-
-### One colour changes everything
-
-This is the same theme with a blue accent. Buttons, progress bars and the speed graph follow along.
-
-<br>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/light-downloads.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/light-downloads-light.png" alt="The same download list in JD Highlighter Light with white cards and yellow progress bars" width="100%"></picture></p>
-
-### Rather have it bright?
-
-JD Highlighter Light has the same cards on a light grey ground.
-
-<br>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/light-settings.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/light-settings-light.png" alt="The User Interface settings in JD Highlighter Light with the Appearance menu open" width="100%"></picture></p>
-
-### Switch looks in one menu
-
-Appearance lists every look you have. In the Docker container that includes the plain ones.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/light-settings.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/jd-highlighter/main/.github/assets/screenshots/light-settings-light.png" alt="The User Interface settings in JD Highlighter Light with the Appearance menu open" width="100%"></picture><br>
+  The Appearance menu in the settings lists every look you have.
+</p>
 
 <br>
 
