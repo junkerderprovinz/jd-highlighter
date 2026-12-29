@@ -222,7 +222,7 @@ If JDownloader is installed in a read-only folder, the installer writes the line
 
 ### Container (Docker / Unraid)
 
-Both themes are bundled in the [JDownloader-for-Unraid container](https://github.com/junkerderprovinz/jdownloader),
+Both themes are bundled in the [JDownloader container](https://github.com/junkerderprovinz/jdownloader),
 and JD Highlighter Dark is its default. The **Appearance** row in JD's settings offers the
 container's four looks: JD Highlighter Dark, JD Highlighter Light, JD Plain Dark and JD Plain
 Light (the plain Carbon look in dark and light). The pick and the accent are kept in
@@ -260,7 +260,7 @@ The **agent** (`jd-highlighter-agent.jar`, compiled for Java 8, so it loads on e
 for the Tabler set, lays the lists onto rounded cards, turns menus and dialogs borderless and
 replaces JD's coloured progress globes with a plain accent ring. JDownloader's own jars stay
 untouched. The agent is the same one the
-[JDownloader-for-Unraid container](https://github.com/junkerderprovinz/jdownloader) runs;
+[JDownloader container](https://github.com/junkerderprovinz/jdownloader) runs;
 `agent/UPSTREAM` names the container commit it comes from.
 
 JD Highlighter Dark runs on `FLATLAF_DARK` and JD Highlighter Light on `FLATLAF_LIGHT`, each
@@ -293,7 +293,7 @@ Set `JD_THEME` to `plain-dark`, `Light` or `JDDEFAULT` and restart the container
 
 The two-path technique, overriding JDownloader's native `colorfor*` config for the content areas
 and loading a FlatLaf custom-defaults `.properties` for the controls, comes from the dark theme
-built into the [JDownloader-for-Unraid container](https://github.com/junkerderprovinz/jdownloader).
+built into the [JDownloader container](https://github.com/junkerderprovinz/jdownloader).
 The chrome icons are [Tabler Icons](https://tabler.io/icons) (MIT, see
 `theme/jd-tabler/LICENSE.tabler`). The agent bundles [ASM](https://asm.ow2.io/) (BSD-3-Clause, see `agent/LICENSE.asm`).
 Sibling to [jd-plain-dark](https://github.com/junkerderprovinz/jd-plain-dark).

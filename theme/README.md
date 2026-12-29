@@ -16,7 +16,7 @@
 ## Keeping in sync with the container
 
 The same themes ship in the
-[JDownloader-for-Unraid container](https://github.com/junkerderprovinz/jdownloader).
+[JDownloader container](https://github.com/junkerderprovinz/jdownloader).
 `agent/UPSTREAM` names the container commit the agent, the `.properties` templates and the
 Tabler icons come from, and CI fails when they differ. The JSON files mirror the
 jd-highlighter branches of `rootfs/usr/local/bin/jdownloader-theme.sh` there.
